@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía Anti-Fake News | Aprende a Identificar la Desinformación</title>
+    <meta name="description" content="¿Sabes distinguir la verdad de la mentira? Descubre cómo funcionan las fake news, su impacto social y herramientas para verificar información.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #003366;
+            --secondary: #00C851;
+            --accent: #FF4D4D;
+            --bg: #F8F9FA;
+            --text: #333;
+            --light-text: #666;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            background-color: var(--bg);
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* --- Header & Hero --- */
+        header {
+            background: linear-gradient(135deg, var(--primary) 0%, #001f3f 100%);
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+            clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%);
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 30px;
+            opacity: 0.9;
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--secondary);
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            transition: transform 0.3s ease;
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+        }
+
+        /* --- Secciones Generales --- */
+        section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: var(--primary);
+        }
+
+        /* --- Grid de Impacto --- */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            border-top: 5px solid var(--primary);
+        }
+
+        .card h3 {
+            margin-bottom: 15px;
+            color: var(--primary);
+        }
+
+        /* --- Checklist --- */
+        .checklist-box {
+            background: #fff;
+            padding: 40px;
+            border-radius: 15px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .check-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            padding: 10px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .check-item input {
+            margin-right: 15px;
+            width: 20px;
+            height: 20px;
+            accent-color: var(--secondary);
+        }
+
+        /* --- Quiz Simulado --- */
+        .quiz-container {
+            background: var(--primary);
+            color: white;
+            padding: 50px;
+            border-radius: 20px;
+            text-align: center;
+        }
+
+        .quiz-options {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .quiz-btn {
+            padding: 10px 25px;
+            border: 2px solid white;
+            background: transparent;
+            color: white;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .quiz-btn:hover {
+            background: white;
+            color: var(--primary);
+        }
+
+        /* --- Footer --- */
+        footer {
+            background: #111;
+            color: white;
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            section { padding: 50px 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container hero">
+            <h1>No todo lo que brilla es verdad.<br>Ni todo lo que lees es noticia.</h1>
+            <p>En la era de la información, el pensamiento crítico es tu mejor defensa. Aprende a detectar fake news y protege tu mente.</p>
+            <a href="#detectar" class="btn">Empezar mi entrenamiento</a>
+        </div>
+    </header>
+
+    <section>
+        <div class="container">
+            <div class="section-title">
+                <h2>¿Qué son las Fake News?</h2>
+                <p>No son simples errores, son herramientas de manipulación.</p>
+            </div>
+            <div style="text-align: center; max-width: 800px; margin: 0 auto;">
+                <p>Son contenidos creados deliberadamente para engañar, manipular o generar clics, disfrazados de información periodística seria para ganar credibilidad.</p>
+                <blockquote style="margin-top: 20px; font-style: italic; color: var(--light-text);">
+                    "Ejemplo: Un titular escandaloso sobre una cura mágica, compartido miles de veces sin base científica."
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <section style="background: #edf2f7;">
+        <div class="container">
+            <div class="section-title">
+                <h2>El Impacto de la Mentira</h2>
+            </div>
+            <div class="grid">
+                <div class="card">
+                    <h3>Social</h3>
+                    <p>Generan polarización extrema y odio injustificado entre comunidades.</p>
+                </div>
+                <div class="card">
+                    <h3>Político</h3>
+                    <p>Pueden alterar resultados electorales y desestabilizar democracias enteras.</p>
+                </div>
+                <div class="card">
+                    <h3>Personal</h3>
+                    <p>Afectan tu salud con remedios falsos y tus finanzas con estafas digitales.</p>
+                </div>
+            </div>
+            <p style="text-align: center; margin-top: 40px; font-weight: bold; color: var(--accent);">
+                Dato: Las noticias falsas se propagan 6 veces más rápido que las verdaderas.
+            </p>
+        </div>
+    </section>
+
+    <section id="detectar">
+        <div class="container">
+            <div class="section-title">
+                <h2>Checklist de Verificación</h2>
+                <p>Hazte estas preguntas antes de compartir:</p>
+            </div>
+            <div class="checklist-box">
+                <div class="check-item">
+                    <input type="checkbox"> <span><strong>¿Quién lo publica?</strong> Revisa si el medio es conocido o un blog anónimo.</span>
+                </div>
+                <div class="check-item">
+                    <input type="checkbox"> <span><strong>¿Es actual?</strong> Muchas noticias viejas se resucitan para manipular.</span>
+                </div>
+                <div class="check-item">
+                    <input type="checkbox"> <span><strong>¿Dice lo mismo el texto que el titular?</strong> Los titulares suelen ser exagerados.</span>
+                </div>
+                <div class="check-item">
+                    <input type="checkbox"> <span><strong>¿Hay fuentes oficiales?</strong> Busca si otros medios serios confirman la noticia.</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <div class="quiz-container">
+                <h2>¿Te la jugarían?</h2>
+                <p style="margin: 20px 0;">Titular: "Científicos descubren que el chocolate permite volar si se come a las 3 AM"</p>
+                <div class="quiz-options">
+                    <button class="quiz-btn" onclick="alert('¡Correcto! Es obviamente falso.')">FAKE</button>
+                    <button class="quiz-btn" onclick="alert('Incorrecto. ¡Ten cuidado con lo que crees!')">REAL</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container" style="text-align: center;">
+            <div class="section-title">
+                <h2>Herramientas de Verificación</h2>
+            </div>
+            <p>Utiliza estas plataformas para chequear datos rápidamente:</p>
+            <div class="grid" style="margin-top:30px;">
+                <div class="card"><strong>Google Reverse Image</strong><br>Verifica el origen de fotos.</div>
+                <div class="card"><strong>Maldita.es</strong><br>Expertos en desmentir bulos.</div>
+                <div class="card"><strong>Newtral</strong><br>Fact-checking profesional.</div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p><strong>La verdad empieza en ti.</strong> No compartas sin pensar.</p>
+            <p style="margin-top: 20px; font-size: 0.8rem; opacity: 0.6;">© 2026 Guía de Alfabetización Digital. Diseñado para la conciencia social.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
